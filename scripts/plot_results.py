@@ -305,10 +305,7 @@ def plot_training(plt, data, destination, dpi, produced):
             decorate(ax, ylabel)
             ax.legend(frameon=False, loc='best')
         fig.suptitle(title, fontsize=15)
-        note = ('星号表示各模型按验证 NDCG@10 选择的最佳轮次。' if kind == 'validation'
-                else '不同模型的损失定义不同，不能根据跨模型损失大小判断推荐效果。')
-        fig.text(.5, .015, note, ha='center', fontsize=9, color='#444444')
-        fig.tight_layout(rect=(0, .06, 1, .92))
+        fig.tight_layout(rect=(0, 0, 1, .92))
         save_figure(plt, fig, name, destination, dpi, produced)
 
 
@@ -333,9 +330,7 @@ def plot_runtime(plt, data, destination, dpi, produced):
     decorate(ax, '耗时（分钟，对数刻度）', '数据集')
     ax.set_title('各组训练与最终评测的实际耗时')
     ax.legend(frameon=False, ncol=3)
-    fig.text(.5, .015, '来自 run_history.json；包含模型运行与最终评测，不含前置数据准备和最终汇总。',
-             ha='center', fontsize=9, color='#444444')
-    fig.tight_layout(rect=(0, .05, 1, 1))
+    fig.tight_layout(rect=(0, 0, 1, 1))
     save_figure(plt, fig, 'runtime_comparison', destination, dpi, produced)
 
 
@@ -366,10 +361,8 @@ def plot_diagnostics(plt, data, destination, dpi, produced, skipped):
         decorate(ax, '已加权损失分量（对数刻度）')
     handles, labels = axes[0].get_legend_handles_labels()
     fig.suptitle('FHCL 每轮损失组成', fontsize=15)
-    fig.legend(handles, labels, loc='lower center', bbox_to_anchor=(.5, .045), ncol=4, frameon=False)
-    fig.text(.5, .01, '各项已含训练权重；竖虚线为最佳验证轮次；零值在对数轴上留空。',
-             ha='center', fontsize=9, color='#444444')
-    fig.tight_layout(rect=(0, .17, 1, .92))
+    fig.legend(handles, labels, loc='lower center', bbox_to_anchor=(.5, .005), ncol=4, frameon=False)
+    fig.tight_layout(rect=(0, .12, 1, .92))
     save_figure(plt, fig, 'fhcl_loss_components', destination, dpi, produced)
 
     fig, axes = plt.subplots(len(data['datasets']), 2, figsize=(12.8, 3.7*len(data['datasets'])), squeeze=False)
@@ -395,9 +388,7 @@ def plot_diagnostics(plt, data, destination, dpi, produced, skipped):
             decorate(ax, '非零门控边比例')
             ax.legend(frameon=False, loc='best')
     fig.suptitle('FHCL 门控边保留率', fontsize=15, y=.995)
-    fig.text(.5, .012, '训练图使用每轮最后一批记录，非整轮平均；验证图使用每轮评测记录，非最终模型重载后的重复记录。',
-             ha='center', fontsize=9, color='#444444')
-    fig.tight_layout(rect=(0, .045, 1, .95))
+    fig.tight_layout(rect=(0, 0, 1, .95))
     save_figure(plt, fig, 'fhcl_gate_retention', destination, dpi, produced)
 
 
