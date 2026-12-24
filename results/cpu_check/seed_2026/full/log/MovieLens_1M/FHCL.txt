@@ -1,0 +1,85 @@
+INFO:root:Namespace(model_name='FHCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-22 10:08:37 ---------------------------------------------
+INFO:root:
+=====================================
+ Arguments            | Values       
+=====================================
+ ablation             | full        
+ batch_size           | 8192        
+ cl_batch_size        | 256         
+ contrastive_weight   | 0.7         
+ data_appendix        |             
+ dataset              | MovieLens_1M
+ denoise_threshold    | 0.7         
+ denoise_weight       | 1.0         
+ dropout              | 0           
+ early_stop           | 2           
+ edge_chunk_size      | 32768       
+ emb_size             | 32          
+ epoch                | 2           
+ eval_batch_size      | 1024        
+ generated_edge_ratio | 0.1         
+ gpu                  |             
+ kan_grid             | 1           
+ l2                   | 1e-05       
+ lr                   | 0.001       
+ main_metric          | NDCG@10     
+ n_hyperedges         | 128         
+ n_layers             | 2           
+ num_neg              | 1           
+ num_workers          | 0           
+ optimizer            | Adam        
+ random_seed          | 2026        
+ reg_weight           | 1e-05       
+ save_final_results   | 1           
+ temperature          | 0.7         
+ test_all             | 0           
+ topk                 | 10,20,50    
+ vgae_weight          | 1.0         
+=====================================
+INFO:root:Device: cpu
+INFO:root:Reading data from "../data", dataset = "MovieLens_1M" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 6034, "# item": 3125, "# entry": 574197
+INFO:root:Save corpus to ../data\MovieLens_1M\BaseReader.pkl
+INFO:root:#params: 2649794
+INFO:root:FHCL(
+  (user_embedding): Embedding(6035, 32, padding_idx=0)
+  (item_embedding): Embedding(3126, 32, padding_idx=0)
+  (fourier): ModuleList(
+    (0-1): 2 x FourierKAN()
+  )
+  (vgae_hidden): Linear(in_features=32, out_features=32, bias=False)
+  (vgae_mean): Linear(in_features=32, out_features=32, bias=False)
+  (vgae_logstd): Linear(in_features=32, out_features=32, bias=True)
+  (edge_networks): ModuleList(
+    (0-1): 2 x Sequential(
+      (0): Linear(in_features=64, out_features=32, bias=True)
+      (1): LeakyReLU(negative_slope=0.2)
+      (2): Linear(in_features=32, out_features=1, bias=True)
+    )
+  )
+  (hypergraphs): ParameterDict(
+      (gu): Parameter containing: [torch.FloatTensor of size 6035x128]
+      (gi): Parameter containing: [torch.FloatTensor of size 3126x128]
+      (du): Parameter containing: [torch.FloatTensor of size 6035x128]
+      (di): Parameter containing: [torch.FloatTensor of size 3126x128]
+  )
+)
+INFO:root:Test Before Training: (HR@10:0.4310,NDCG@10:0.2437,HR@20:0.6145,NDCG@20:0.2897,HR@50:0.8603,NDCG@50:0.3387)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=61.7585 [593.4 s]	dev=(HR@10:0.4801,NDCG@10:0.2681) [3.1 s] *
+INFO:root:Epoch 2     loss=44.6191 [585.7 s]	dev=(HR@10:0.4878,NDCG@10:0.2724) [3.1 s] *
+INFO:root:
+Best Iter(dev)=    2	 dev=(HR@10:0.4878,NDCG@10:0.2724) [1185.3 s] 
+INFO:root:Load model from D:/机器学习实验/理论大作业/FHCL-Coursework/results/cpu_check/seed_2026/full/checkpoints/MovieLens_1M/FHCL.pt
+INFO:root:
+Dev  After Training: (HR@10:0.4878,NDCG@10:0.2724,HR@20:0.6748,NDCG@20:0.3197,HR@50:0.9108,NDCG@50:0.3672)
+INFO:root:
+Test After Training: (HR@10:0.4734,NDCG@10:0.2642,HR@20:0.6656,NDCG@20:0.3128,HR@50:0.9180,NDCG@50:0.3634)
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/cpu_check/seed_2026/full/log/MovieLens_1M\FHCL\rec-FHCL-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/cpu_check/seed_2026/full/log/MovieLens_1M\FHCL\rec-FHCL-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-22 10:28:40 ---------------------------------------------

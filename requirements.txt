@@ -1,0 +1,9 @@
+# Python >= 3.10; install the correct CPU/CUDA torch build for your machine.
+torch>=2.1
+numpy>=1.24
+pandas>=1.5
+scipy>=1.10
+scikit-learn>=1.1
+tqdm>=4.66
+PyYAML>=6
+matplotlib>=3.9

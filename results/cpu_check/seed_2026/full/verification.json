@@ -1,0 +1,105 @@
+{
+  "original_framework_unchanged": true,
+  "changed_or_missing": [],
+  "new_files": [],
+  "original_files_checked": 109,
+  "completed_model_dataset_pairs": 6,
+  "recommendation_files": [
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "BPRMF",
+      "phase": "dev",
+      "rows": 14681,
+      "candidates_per_row": 100,
+      "recomputed_metrics_match_log": true
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "BPRMF",
+      "phase": "test",
+      "rows": 14681,
+      "candidates_per_row": 100,
+      "recomputed_metrics_match_log": true
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "FHCL",
+      "phase": "dev",
+      "rows": 14681,
+      "candidates_per_row": 100,
+      "recomputed_metrics_match_log": true
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "FHCL",
+      "phase": "test",
+      "rows": 14681,
+      "candidates_per_row": 100,
+      "recomputed_metrics_match_log": true
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "LightGCN",
+      "phase": "dev",
+      "rows": 14681,
+      "candidates_per_row": 100,
+      "recomputed_metrics_match_log": true
+    },
+    {
+      "dataset": "Grocery_and_Gourmet_Food",
+      "model": "LightGCN",
+      "phase": "test",
+      "rows": 14681,
+      "candidates_per_row": 100,
+      "recomputed_metrics_match_log": true
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "model": "BPRMF",
+      "phase": "dev",
+      "rows": 2589,
+      "candidates_per_row": 100,
+      "recomputed_metrics_match_log": true
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "model": "BPRMF",
+      "phase": "test",
+      "rows": 2877,
+      "candidates_per_row": 100,
+      "recomputed_metrics_match_log": true
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "model": "FHCL",
+      "phase": "dev",
+      "rows": 2589,
+      "candidates_per_row": 100,
+      "recomputed_metrics_match_log": true
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "model": "FHCL",
+      "phase": "test",
+      "rows": 2877,
+      "candidates_per_row": 100,
+      "recomputed_metrics_match_log": true
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "model": "LightGCN",
+      "phase": "dev",
+      "rows": 2589,
+      "candidates_per_row": 100,
+      "recomputed_metrics_match_log": true
+    },
+    {
+      "dataset": "MovieLens_1M",
+      "model": "LightGCN",
+      "phase": "test",
+      "rows": 2877,
+      "candidates_per_row": 100,
+      "recomputed_metrics_match_log": true
+    }
+  ]
+}

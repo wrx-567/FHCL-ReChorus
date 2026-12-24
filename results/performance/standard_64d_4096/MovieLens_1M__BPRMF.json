@@ -1,0 +1,57 @@
+{
+  "dataset": "MovieLens_1M",
+  "model": "BPRMF",
+  "settings": {
+    "datasets": [
+      "Grocery_and_Gourmet_Food",
+      "MovieLens_1M"
+    ],
+    "models": [
+      "FHCL",
+      "LightGCN",
+      "BPRMF"
+    ],
+    "seed": 2026,
+    "device": "cpu",
+    "embedding_dimension": 64,
+    "graph_layers": 2,
+    "hyperedges": 128,
+    "fourier_grid": 1,
+    "contrastive_weight": 0.7,
+    "temperature": 0.7,
+    "edge_keep_threshold": 0.7,
+    "epochs": 30,
+    "early_stop": 8,
+    "batch_size": 4096,
+    "eval_batch_size": 1024,
+    "train_negatives": 1,
+    "eval_negatives": 99,
+    "topk": "10,20,50",
+    "metrics": "NDCG,HR",
+    "threads": 2,
+    "num_workers": 0,
+    "learning_rate": 0.001,
+    "regularization": 1e-05,
+    "cl_batch_size": 256
+  },
+  "measured_training_steps": 3,
+  "warmup_steps": 1,
+  "training_rows": 568731,
+  "training_batches_per_epoch": 139,
+  "step_seconds": [
+    0.03508429997600615,
+    0.031683899986092,
+    0.03126509999856353
+  ],
+  "mean_step_seconds": 0.032677766653553895,
+  "setup_seconds": 3.71325190004427,
+  "evaluation_seconds": {
+    "dev": 0.07670600002165884,
+    "test": 0.07727959996555
+  },
+  "estimated_seconds_per_epoch": 4.618915564865651,
+  "estimated_30_epoch_seconds": 138.56746694596953,
+  "finite_losses": true,
+  "note": "Real forward, loss, backward and Adam steps; short sample, not a converged training result.",
+  "finished_utc": "2026-12-22T06:00:31.239944+00:00"
+}

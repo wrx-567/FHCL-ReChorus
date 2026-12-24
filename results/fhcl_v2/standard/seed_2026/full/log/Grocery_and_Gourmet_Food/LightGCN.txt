@@ -1,0 +1,83 @@
+INFO:root:Namespace(model_name='LightGCN', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-23 02:29:14 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 4096                
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0                   
+ early_stop         | 8                   
+ emb_size           | 64                  
+ epoch              | 30                  
+ eval_batch_size    | 1024                
+ gpu                |                     
+ l2                 | 1e-05               
+ lr                 | 0.001               
+ main_metric        | NDCG@10             
+ n_layers           | 2                   
+ num_neg            | 1                   
+ num_workers        | 0                   
+ optimizer          | Adam                
+ random_seed        | 2026                
+ save_final_results | 1                   
+ test_all           | 0                   
+ topk               | 10,20,50            
+===========================================
+INFO:root:Device: cpu
+INFO:root:Load corpus from ../data\Grocery_and_Gourmet_Food\BaseReader.pkl
+INFO:root:#params: 1497344
+INFO:root:LightGCN(
+  (encoder): LGCNEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.FloatTensor of size 8714x64]
+        (user_emb): Parameter containing: [torch.FloatTensor of size 14682x64]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@10:0.0986,NDCG@10:0.0447,HR@20:0.1984,NDCG@20:0.0696,HR@50:0.5036,NDCG@50:0.1291)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.6918 [14.7 s]	dev=(HR@10:0.3817,NDCG@10:0.2109) [2.9 s] *
+INFO:root:Epoch 2     loss=0.6702 [9.3 s]	dev=(HR@10:0.3814,NDCG@10:0.2097) [2.2 s]
+INFO:root:Epoch 3     loss=0.6118 [10.4 s]	dev=(HR@10:0.3901,NDCG@10:0.2145) [3.3 s] *
+INFO:root:Epoch 4     loss=0.5491 [8.3 s]	dev=(HR@10:0.3986,NDCG@10:0.2196) [2.1 s] *
+INFO:root:Epoch 5     loss=0.5076 [8.5 s]	dev=(HR@10:0.4037,NDCG@10:0.2249) [2.1 s] *
+INFO:root:Epoch 6     loss=0.4830 [8.2 s]	dev=(HR@10:0.4078,NDCG@10:0.2293) [2.1 s] *
+INFO:root:Epoch 7     loss=0.4685 [10.1 s]	dev=(HR@10:0.4126,NDCG@10:0.2336) [3.0 s] *
+INFO:root:Epoch 8     loss=0.4590 [8.3 s]	dev=(HR@10:0.4203,NDCG@10:0.2385) [2.3 s] *
+INFO:root:Epoch 9     loss=0.4530 [8.2 s]	dev=(HR@10:0.4233,NDCG@10:0.2420) [2.1 s] *
+INFO:root:Epoch 10    loss=0.4482 [8.1 s]	dev=(HR@10:0.4264,NDCG@10:0.2452) [1.9 s] *
+INFO:root:Epoch 11    loss=0.4434 [8.5 s]	dev=(HR@10:0.4310,NDCG@10:0.2494) [2.7 s] *
+INFO:root:Epoch 12    loss=0.4396 [8.7 s]	dev=(HR@10:0.4362,NDCG@10:0.2529) [2.1 s] *
+INFO:root:Epoch 13    loss=0.4368 [7.7 s]	dev=(HR@10:0.4401,NDCG@10:0.2563) [1.9 s] *
+INFO:root:Epoch 14    loss=0.4329 [8.2 s]	dev=(HR@10:0.4441,NDCG@10:0.2596) [2.1 s] *
+INFO:root:Epoch 15    loss=0.4293 [7.9 s]	dev=(HR@10:0.4500,NDCG@10:0.2637) [1.8 s] *
+INFO:root:Epoch 16    loss=0.4258 [7.9 s]	dev=(HR@10:0.4556,NDCG@10:0.2672) [1.9 s] *
+INFO:root:Epoch 17    loss=0.4232 [9.8 s]	dev=(HR@10:0.4624,NDCG@10:0.2716) [2.3 s] *
+INFO:root:Epoch 18    loss=0.4195 [10.2 s]	dev=(HR@10:0.4669,NDCG@10:0.2757) [2.4 s] *
+INFO:root:Epoch 19    loss=0.4158 [10.4 s]	dev=(HR@10:0.4705,NDCG@10:0.2790) [3.0 s] *
+INFO:root:Epoch 20    loss=0.4115 [10.5 s]	dev=(HR@10:0.4767,NDCG@10:0.2828) [2.5 s] *
+INFO:root:Epoch 21    loss=0.4081 [10.7 s]	dev=(HR@10:0.4819,NDCG@10:0.2869) [2.4 s] *
+INFO:root:Epoch 22    loss=0.4037 [10.2 s]	dev=(HR@10:0.4872,NDCG@10:0.2902) [2.5 s] *
+INFO:root:Epoch 23    loss=0.4007 [10.5 s]	dev=(HR@10:0.4932,NDCG@10:0.2939) [2.8 s] *
+INFO:root:Epoch 24    loss=0.3973 [13.1 s]	dev=(HR@10:0.4964,NDCG@10:0.2968) [3.3 s] *
+INFO:root:Epoch 25    loss=0.3932 [51.9 s]	dev=(HR@10:0.4995,NDCG@10:0.2997) [6.0 s] *
+INFO:root:Epoch 26    loss=0.3885 [16.6 s]	dev=(HR@10:0.5026,NDCG@10:0.3021) [3.0 s] *
+INFO:root:Epoch 27    loss=0.3866 [9.5 s]	dev=(HR@10:0.5061,NDCG@10:0.3052) [2.7 s] *
+INFO:root:Epoch 28    loss=0.3820 [13.7 s]	dev=(HR@10:0.5089,NDCG@10:0.3073) [3.6 s] *
+INFO:root:Epoch 29    loss=0.3792 [13.6 s]	dev=(HR@10:0.5120,NDCG@10:0.3098) [3.5 s] *
+INFO:root:Epoch 30    loss=0.3763 [11.6 s]	dev=(HR@10:0.5143,NDCG@10:0.3115) [4.0 s] *
+INFO:root:
+Best Iter(dev)=   30	 dev=(HR@10:0.5143,NDCG@10:0.3115) [425.9 s] 
+INFO:root:Load model from D:/机器学习实验/理论大作业/FHCL-Coursework/results/fhcl_v2/standard/seed_2026/full/checkpoints/Grocery_and_Gourmet_Food/LightGCN.pt
+INFO:root:
+Dev  After Training: (HR@10:0.5143,NDCG@10:0.3115,HR@20:0.6305,NDCG@20:0.3410,HR@50:0.8233,NDCG@50:0.3791)
+INFO:root:
+Test After Training: (HR@10:0.4517,NDCG@10:0.2606,HR@20:0.5792,NDCG@20:0.2927,HR@50:0.7955,NDCG@50:0.3354)
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/fhcl_v2/standard/seed_2026/full/log/Grocery_and_Gourmet_Food\LightGCN\rec-LightGCN-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/fhcl_v2/standard/seed_2026/full/log/Grocery_and_Gourmet_Food\LightGCN\rec-LightGCN-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-23 02:36:59 ---------------------------------------------

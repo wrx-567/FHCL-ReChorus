@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pkl
+*.pt
+ReChorus/data/MovieLens_1M/ml-1m/
+ReChorus/data/MovieLens_1M/ml-1m.zip
+ReChorus/data/MovieLens_1M/train.csv
+ReChorus/data/MovieLens_1M/dev.csv
+ReChorus/data/MovieLens_1M/test.csv
+results/
+tmp/

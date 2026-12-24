@@ -1,0 +1,382 @@
+{
+  "dataset": "MovieLens_1M",
+  "steps": [
+    {
+      "step": 1,
+      "loss": 12.92152214050293,
+      "weighted_components": {
+        "recommendation_bpr": 0.6867398619651794,
+        "generated_bpr": 0.6687299609184265,
+        "denoised_bpr": 0.6931188106536865,
+        "reconstruction": 0.013875160366296768,
+        "kl": 0.015088911168277264,
+        "expected_l0": 0.0009779995307326317,
+        "contrastive": 10.810952186584473,
+        "explicit_l2": 0.032039400190114975
+      },
+      "seconds": 46.368612799968105,
+      "training_gates": [
+        {
+          "probability_mean": 0.9002860188484192,
+          "expected_active_mean": 0.9780973196029663,
+          "sampled_or_eval_nonzero_fraction": 0.9780880808830261,
+          "deterministic_nonzero_fraction": 1.0
+        },
+        {
+          "probability_mean": 0.8994666337966919,
+          "expected_active_mean": 0.9779016971588135,
+          "sampled_or_eval_nonzero_fraction": 0.9780300259590149,
+          "deterministic_nonzero_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "loss": 13.298492431640625,
+      "weighted_components": {
+        "recommendation_bpr": 0.5974907279014587,
+        "generated_bpr": 0.4785190522670746,
+        "denoised_bpr": 0.6931266784667969,
+        "reconstruction": 0.013766909949481487,
+        "kl": 0.015091446228325367,
+        "expected_l0": 0.0009780175751075149,
+        "contrastive": 11.467549324035645,
+        "explicit_l2": 0.0319703184068203
+      },
+      "seconds": 14.179412600002252,
+      "training_gates": [
+        {
+          "probability_mean": 0.9006572365760803,
+          "expected_active_mean": 0.9781858921051025,
+          "sampled_or_eval_nonzero_fraction": 0.9781249761581421,
+          "deterministic_nonzero_fraction": 1.0
+        },
+        {
+          "probability_mean": 0.8992466330528259,
+          "expected_active_mean": 0.9778491258621216,
+          "sampled_or_eval_nonzero_fraction": 0.9775851964950562,
+          "deterministic_nonzero_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "loss": 13.863536834716797,
+      "weighted_components": {
+        "recommendation_bpr": 0.48327216506004333,
+        "generated_bpr": 1.0084818601608276,
+        "denoised_bpr": 0.693122923374176,
+        "reconstruction": 0.013224679976701736,
+        "kl": 0.015088807791471481,
+        "expected_l0": 0.0009780081454664469,
+        "contrastive": 11.61741828918457,
+        "explicit_l2": 0.031950000673532486
+      },
+      "seconds": 14.106462600000668,
+      "training_gates": [
+        {
+          "probability_mean": 0.9007428288459778,
+          "expected_active_mean": 0.9782062768936157,
+          "sampled_or_eval_nonzero_fraction": 0.9781636595726013,
+          "deterministic_nonzero_fraction": 1.0
+        },
+        {
+          "probability_mean": 0.8990837335586548,
+          "expected_active_mean": 0.9778100252151489,
+          "sampled_or_eval_nonzero_fraction": 0.9773407578468323,
+          "deterministic_nonzero_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "loss": 13.292724609375,
+      "weighted_components": {
+        "recommendation_bpr": 0.5119278430938721,
+        "generated_bpr": 0.4873245358467102,
+        "denoised_bpr": 0.6931015849113464,
+        "reconstruction": 0.01356701459735632,
+        "kl": 0.015065761283040047,
+        "expected_l0": 0.0009780069813132286,
+        "contrastive": 11.538846969604492,
+        "explicit_l2": 0.031912561506032944
+      },
+      "seconds": 14.819006999954581,
+      "training_gates": [
+        {
+          "probability_mean": 0.9008685350418091,
+          "expected_active_mean": 0.9782363176345825,
+          "sampled_or_eval_nonzero_fraction": 0.9785311222076416,
+          "deterministic_nonzero_fraction": 1.0
+        },
+        {
+          "probability_mean": 0.8989473581314087,
+          "expected_active_mean": 0.9777774810791016,
+          "sampled_or_eval_nonzero_fraction": 0.9775711297988892,
+          "deterministic_nonzero_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "loss": 13.278319358825684,
+      "weighted_components": {
+        "recommendation_bpr": 0.6152256727218628,
+        "generated_bpr": 0.4813661575317383,
+        "denoised_bpr": 0.6930716633796692,
+        "reconstruction": 0.013774254359304905,
+        "kl": 0.015052932314574718,
+        "expected_l0": 0.0009780068648979068,
+        "contrastive": 11.426960945129395,
+        "explicit_l2": 0.031889695674180984
+      },
+      "seconds": 14.745685499976389,
+      "training_gates": [
+        {
+          "probability_mean": 0.9010298848152161,
+          "expected_active_mean": 0.9782747626304626,
+          "sampled_or_eval_nonzero_fraction": 0.9780458807945251,
+          "deterministic_nonzero_fraction": 1.0
+        },
+        {
+          "probability_mean": 0.8987858295440674,
+          "expected_active_mean": 0.9777387976646423,
+          "sampled_or_eval_nonzero_fraction": 0.977875292301178,
+          "deterministic_nonzero_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "loss": 13.242106437683105,
+      "weighted_components": {
+        "recommendation_bpr": 0.6488975286483765,
+        "generated_bpr": 0.5558412075042725,
+        "denoised_bpr": 0.6930429935455322,
+        "reconstruction": 0.013806541450321674,
+        "kl": 0.015047729015350342,
+        "expected_l0": 0.0009780005784705281,
+        "contrastive": 11.282608985900879,
+        "explicit_l2": 0.03188323602080345
+      },
+      "seconds": 15.12770199996885,
+      "training_gates": [
+        {
+          "probability_mean": 0.9011063575744629,
+          "expected_active_mean": 0.9782930016517639,
+          "sampled_or_eval_nonzero_fraction": 0.9783061146736145,
+          "deterministic_nonzero_fraction": 1.0
+        },
+        {
+          "probability_mean": 0.8986567854881287,
+          "expected_active_mean": 0.9777080416679382,
+          "sampled_or_eval_nonzero_fraction": 0.9774990081787109,
+          "deterministic_nonzero_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "loss": 13.266190528869629,
+      "weighted_components": {
+        "recommendation_bpr": 0.6411648392677307,
+        "generated_bpr": 0.5403482913970947,
+        "denoised_bpr": 0.693020761013031,
+        "reconstruction": 0.013805130496621132,
+        "kl": 0.015035170130431652,
+        "expected_l0": 0.0009779974352568388,
+        "contrastive": 11.329955101013184,
+        "explicit_l2": 0.0318836010992527
+      },
+      "seconds": 14.337734400003683,
+      "training_gates": [
+        {
+          "probability_mean": 0.9012270569801331,
+          "expected_active_mean": 0.9783216714859009,
+          "sampled_or_eval_nonzero_fraction": 0.9781795144081116,
+          "deterministic_nonzero_fraction": 1.0
+        },
+        {
+          "probability_mean": 0.8985108137130737,
+          "expected_active_mean": 0.9776731133460999,
+          "sampled_or_eval_nonzero_fraction": 0.9775148630142212,
+          "deterministic_nonzero_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "loss": 13.31169319152832,
+      "weighted_components": {
+        "recommendation_bpr": 0.6334637403488159,
+        "generated_bpr": 0.5322849750518799,
+        "denoised_bpr": 0.6930031776428223,
+        "reconstruction": 0.013760022819042206,
+        "kl": 0.015020566061139107,
+        "expected_l0": 0.0009780090767890215,
+        "contrastive": 11.391291618347168,
+        "explicit_l2": 0.03189096972346306
+      },
+      "seconds": 14.354966300015803,
+      "training_gates": [
+        {
+          "probability_mean": 0.9014028310775757,
+          "expected_active_mean": 0.9783636927604675,
+          "sampled_or_eval_nonzero_fraction": 0.9783307313919067,
+          "deterministic_nonzero_fraction": 1.0
+        },
+        {
+          "probability_mean": 0.898432195186615,
+          "expected_active_mean": 0.9776543378829956,
+          "sampled_or_eval_nonzero_fraction": 0.9780458807945251,
+          "deterministic_nonzero_fraction": 1.0
+        }
+      ]
+    }
+  ],
+  "config": {
+    "datasets": [
+      "Grocery_and_Gourmet_Food",
+      "MovieLens_1M"
+    ],
+    "models": [
+      "FHCL",
+      "LightGCN",
+      "BPRMF"
+    ],
+    "seed": 2026,
+    "device": "cpu",
+    "embedding_dimension": 64,
+    "graph_layers": 2,
+    "hyperedges": 128,
+    "fourier_grid": 1,
+    "contrastive_weight": 0.7,
+    "temperature": 0.7,
+    "edge_keep_threshold": 0.7,
+    "epochs": 30,
+    "early_stop": 8,
+    "batch_size": 4096,
+    "eval_batch_size": 1024,
+    "train_negatives": 1,
+    "eval_negatives": 99,
+    "topk": "10,20,50",
+    "metrics": "NDCG,HR",
+    "threads": 2,
+    "num_workers": 0,
+    "learning_rate": 0.001,
+    "regularization": 1e-05,
+    "cl_batch_size": 256,
+    "implementation_version": "fhcl_v2",
+    "reconstruction_weight": 0.01,
+    "kl_weight": 0.01,
+    "denoise_weight": 0.001,
+    "denoise_eval_mode": "continuous"
+  },
+  "validation_before": {
+    "NDCG@10": 0.25656813383102417,
+    "HR@10": 0.4553881883621216,
+    "rows": 2589,
+    "gates": [
+      {
+        "probability_mean": 0.9002860188484192,
+        "expected_active_mean": 0.9780973196029663,
+        "sampled_or_eval_nonzero_fraction": 1.0,
+        "deterministic_nonzero_fraction": 1.0
+      },
+      {
+        "probability_mean": 0.899467408657074,
+        "expected_active_mean": 0.9779018759727478,
+        "sampled_or_eval_nonzero_fraction": 1.0,
+        "deterministic_nonzero_fraction": 1.0
+      }
+    ]
+  },
+  "validation_after": {
+    "NDCG@10": 0.25598758459091187,
+    "HR@10": 0.4685206711292267,
+    "rows": 2589,
+    "gates": [
+      {
+        "probability_mean": 0.90153968334198,
+        "expected_active_mean": 0.9783961772918701,
+        "sampled_or_eval_nonzero_fraction": 1.0,
+        "deterministic_nonzero_fraction": 1.0
+      },
+      {
+        "probability_mean": 0.8983340859413147,
+        "expected_active_mean": 0.9776307940483093,
+        "sampled_or_eval_nonzero_fraction": 1.0,
+        "deterministic_nonzero_fraction": 1.0
+      }
+    ]
+  },
+  "first_step_gradient_norms": {
+    "recommendation_bpr": {
+      "user_embedding": 0.0034960624761879444,
+      "fourier_cosine": 1.0805168151855469
+    },
+    "generated_bpr": {
+      "user_embedding": 0.011162813752889633,
+      "fourier_cosine": 4.078495502471924
+    },
+    "denoised_bpr": {
+      "user_embedding": 0.00022930899285711348,
+      "fourier_cosine": null
+    },
+    "reconstruction": {
+      "user_embedding": 7.5288071457180195e-06,
+      "fourier_cosine": 0.0026844271924346685
+    },
+    "kl": {
+      "user_embedding": 8.311254532600287e-06,
+      "fourier_cosine": 0.002714538248255849
+    },
+    "expected_l0": {
+      "user_embedding": 6.1717457811028e-08,
+      "fourier_cosine": null
+    },
+    "contrastive": {
+      "user_embedding": 0.20758773386478424,
+      "fourier_cosine": 41.34553527832031
+    },
+    "explicit_l2": {
+      "user_embedding": 0.0004981702077202499,
+      "fourier_cosine": 3.212673618691042e-06
+    }
+  },
+  "training_diagnostics": {
+    "weighted_losses_mean": {
+      "recommendation_bpr": 0.6022727973759174,
+      "generated_bpr": 0.594112005084753,
+      "denoised_bpr": 0.6930760741233826,
+      "reconstruction": 0.013697464251890779,
+      "kl": 0.015061415499076247,
+      "expected_l0": 0.0009780057735042647,
+      "contrastive": 11.358197927474976,
+      "explicit_l2": 0.03192747291177511
+    },
+    "last_training_gates": [
+      {
+        "probability_mean": 0.9014028310775757,
+        "expected_active_mean": 0.9783636927604675,
+        "sampled_or_eval_nonzero_fraction": 0.9783307313919067,
+        "deterministic_nonzero_fraction": 1.0
+      },
+      {
+        "probability_mean": 0.898432195186615,
+        "expected_active_mean": 0.9776543378829956,
+        "sampled_or_eval_nonzero_fraction": 0.9780458807945251,
+        "deterministic_nonzero_fraction": 1.0
+      }
+    ],
+    "kl_normalization": "real_nodes_and_embedding_coordinates",
+    "optimizer_weight_decay": 0.0,
+    "denoise_eval_mode": "continuous"
+  },
+  "optimizer_weight_decay": [
+    0.0,
+    0.0
+  ],
+  "note": "Only a bounded pipeline/gradient check from scratch, not a converged performance claim. Test set not evaluated.",
+  "finished_utc": "2026-12-22T16:38:15.136629+00:00"
+}

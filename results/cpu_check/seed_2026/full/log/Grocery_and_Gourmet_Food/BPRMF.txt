@@ -1,0 +1,50 @@
+INFO:root:Namespace(model_name='BPRMF', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-22 10:08:15 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 8192                
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0                   
+ early_stop         | 2                   
+ emb_size           | 32                  
+ epoch              | 2                   
+ eval_batch_size    | 1024                
+ gpu                |                     
+ l2                 | 1e-05               
+ lr                 | 0.001               
+ main_metric        | NDCG@10             
+ num_neg            | 1                   
+ num_workers        | 0                   
+ optimizer          | Adam                
+ random_seed        | 2026                
+ save_final_results | 1                   
+ test_all           | 0                   
+ topk               | 10,20,50            
+===========================================
+INFO:root:Device: cpu
+INFO:root:Load corpus from ../data\Grocery_and_Gourmet_Food\BaseReader.pkl
+INFO:root:#params: 748672
+INFO:root:BPRMF(
+  (u_embeddings): Embedding(14682, 32)
+  (i_embeddings): Embedding(8714, 32)
+)
+INFO:root:Test Before Training: (HR@10:0.0988,NDCG@10:0.0454,HR@20:0.1958,NDCG@20:0.0696,HR@50:0.4958,NDCG@50:0.1282)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.6931 [3.7 s]	dev=(HR@10:0.1123,NDCG@10:0.0520) [0.1 s] *
+INFO:root:Epoch 2     loss=0.6929 [1.1 s]	dev=(HR@10:0.1612,NDCG@10:0.0846) [0.1 s] *
+INFO:root:
+Best Iter(dev)=    2	 dev=(HR@10:0.1612,NDCG@10:0.0846) [5.0 s] 
+INFO:root:Load model from D:/机器学习实验/理论大作业/FHCL-Coursework/results/cpu_check/seed_2026/full/checkpoints/Grocery_and_Gourmet_Food/BPRMF.pt
+INFO:root:
+Dev  After Training: (HR@10:0.1612,NDCG@10:0.0846,HR@20:0.2706,NDCG@20:0.1119,HR@50:0.5479,NDCG@50:0.1663)
+INFO:root:
+Test After Training: (HR@10:0.1446,NDCG@10:0.0735,HR@20:0.2525,NDCG@20:0.1005,HR@50:0.5298,NDCG@50:0.1548)
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/cpu_check/seed_2026/full/log/Grocery_and_Gourmet_Food\BPRMF\rec-BPRMF-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/cpu_check/seed_2026/full/log/Grocery_and_Gourmet_Food\BPRMF\rec-BPRMF-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-22 10:08:31 ---------------------------------------------

@@ -1,0 +1,55 @@
+INFO:root:Namespace(model_name='LightGCN', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-22 10:07:38 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments          | Values               
+===========================================
+ batch_size         | 8192                
+ data_appendix      |                     
+ dataset            | Grocery_and_Gourm...
+ dropout            | 0                   
+ early_stop         | 2                   
+ emb_size           | 32                  
+ epoch              | 2                   
+ eval_batch_size    | 1024                
+ gpu                |                     
+ l2                 | 1e-05               
+ lr                 | 0.001               
+ main_metric        | NDCG@10             
+ n_layers           | 2                   
+ num_neg            | 1                   
+ num_workers        | 0                   
+ optimizer          | Adam                
+ random_seed        | 2026                
+ save_final_results | 1                   
+ test_all           | 0                   
+ topk               | 10,20,50            
+===========================================
+INFO:root:Device: cpu
+INFO:root:Load corpus from ../data\Grocery_and_Gourmet_Food\BaseReader.pkl
+INFO:root:#params: 748672
+INFO:root:LightGCN(
+  (encoder): LGCNEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.FloatTensor of size 8714x32]
+        (user_emb): Parameter containing: [torch.FloatTensor of size 14682x32]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@10:0.0974,NDCG@10:0.0440,HR@20:0.1970,NDCG@20:0.0688,HR@50:0.5031,NDCG@50:0.1284)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.6930 [4.8 s]	dev=(HR@10:0.3354,NDCG@10:0.1918) [0.9 s] *
+INFO:root:Epoch 2     loss=0.6917 [2.5 s]	dev=(HR@10:0.3962,NDCG@10:0.2299) [0.9 s] *
+INFO:root:
+Best Iter(dev)=    2	 dev=(HR@10:0.3962,NDCG@10:0.2299) [9.1 s] 
+INFO:root:Load model from D:/机器学习实验/理论大作业/FHCL-Coursework/results/cpu_check/seed_2026/full/checkpoints/Grocery_and_Gourmet_Food/LightGCN.pt
+INFO:root:
+Dev  After Training: (HR@10:0.3962,NDCG@10:0.2299,HR@20:0.4999,NDCG@20:0.2560,HR@50:0.7171,NDCG@50:0.2987)
+INFO:root:
+Test After Training: (HR@10:0.3685,NDCG@10:0.1961,HR@20:0.4696,NDCG@20:0.2216,HR@50:0.7004,NDCG@50:0.2669)
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/cpu_check/seed_2026/full/log/Grocery_and_Gourmet_Food\LightGCN\rec-LightGCN-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/cpu_check/seed_2026/full/log/Grocery_and_Gourmet_Food\LightGCN\rec-LightGCN-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-22 10:08:09 ---------------------------------------------

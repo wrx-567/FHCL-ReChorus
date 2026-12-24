@@ -1,0 +1,93 @@
+INFO:root:Namespace(model_name='FHCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-22 16:39:55 ---------------------------------------------
+INFO:root:
+=====================================
+ Arguments            | Values       
+=====================================
+ ablation             | full        
+ batch_size           | 4096        
+ cl_batch_size        | 256         
+ contrastive_weight   | 0.7         
+ data_appendix        |             
+ dataset              | MovieLens_1M
+ denoise_threshold    | 0.7         
+ denoise_weight       | 1.0         
+ dropout              | 0           
+ early_stop           | 8           
+ edge_chunk_size      | 32768       
+ emb_size             | 64          
+ epoch                | 30          
+ eval_batch_size      | 1024        
+ generated_edge_ratio | 0.1         
+ gpu                  |             
+ kan_grid             | 1           
+ l2                   | 1e-05       
+ lr                   | 0.001       
+ main_metric          | NDCG@10     
+ n_hyperedges         | 128         
+ n_layers             | 2           
+ num_neg              | 1           
+ num_workers          | 0           
+ optimizer            | Adam        
+ random_seed          | 2026        
+ reg_weight           | 1e-05       
+ save_final_results   | 1           
+ temperature          | 0.7         
+ test_all             | 0           
+ topk                 | 10,20,50    
+ vgae_weight          | 1.0         
+=====================================
+INFO:root:Device: cpu
+INFO:root:Reading data from "../data", dataset = "MovieLens_1M" 
+INFO:root:Counting dataset statistics...
+INFO:root:"# user": 6034, "# item": 3125, "# entry": 574197
+INFO:root:Save corpus to ../data\MovieLens_1M\BaseReader.pkl
+INFO:root:#params: 2976898
+INFO:root:FHCL(
+  (user_embedding): Embedding(6035, 64, padding_idx=0)
+  (item_embedding): Embedding(3126, 64, padding_idx=0)
+  (fourier): ModuleList(
+    (0-1): 2 x FourierKAN()
+  )
+  (vgae_hidden): Linear(in_features=64, out_features=64, bias=False)
+  (vgae_mean): Linear(in_features=64, out_features=64, bias=False)
+  (vgae_logstd): Linear(in_features=64, out_features=64, bias=True)
+  (edge_networks): ModuleList(
+    (0-1): 2 x Sequential(
+      (0): Linear(in_features=128, out_features=64, bias=True)
+      (1): LeakyReLU(negative_slope=0.2)
+      (2): Linear(in_features=64, out_features=1, bias=True)
+    )
+  )
+  (hypergraphs): ParameterDict(
+      (gu): Parameter containing: [torch.FloatTensor of size 6035x128]
+      (gi): Parameter containing: [torch.FloatTensor of size 3126x128]
+      (du): Parameter containing: [torch.FloatTensor of size 6035x128]
+      (di): Parameter containing: [torch.FloatTensor of size 3126x128]
+  )
+)
+INFO:root:Test Before Training: (HR@10:0.4390,NDCG@10:0.2408,HR@20:0.6243,NDCG@20:0.2874,HR@50:0.8686,NDCG@50:0.3364)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=67.6529 [2168.3 s]	dev=(HR@10:0.4797,NDCG@10:0.2647) [4.6 s] *
+INFO:root:Epoch 2     loss=41.1347 [2350.3 s]	dev=(HR@10:0.4554,NDCG@10:0.2597) [4.9 s]
+INFO:root:Epoch 3     loss=32.7590 [3162.0 s]	dev=(HR@10:0.4508,NDCG@10:0.2530) [7.8 s]
+INFO:root:Epoch 4     loss=30.0351 [3463.3 s]	dev=(HR@10:0.4658,NDCG@10:0.2599) [19.5 s]
+INFO:root:Epoch 5     loss=28.2008 [2689.1 s]	dev=(HR@10:0.4334,NDCG@10:0.2391) [4.5 s]
+INFO:root:Epoch 6     loss=26.6893 [1988.3 s]	dev=(HR@10:0.4623,NDCG@10:0.2585) [5.2 s]
+INFO:root:Epoch 7     loss=25.4936 [2366.5 s]	dev=(HR@10:0.4647,NDCG@10:0.2572) [8.7 s]
+INFO:root:Epoch 8     loss=24.4191 [2502.8 s]	dev=(HR@10:0.4419,NDCG@10:0.2438) [4.4 s]
+INFO:root:Epoch 9     loss=23.4943 [1850.7 s]	dev=(HR@10:0.4573,NDCG@10:0.2542) [4.7 s]
+INFO:root:Early stop at 9 based on dev result.
+INFO:root:
+Best Iter(dev)=    1	 dev=(HR@10:0.4797,NDCG@10:0.2647) [22605.8 s] 
+INFO:root:Load model from D:/机器学习实验/理论大作业/FHCL-Coursework/results/standard/seed_2026/full/checkpoints/MovieLens_1M/FHCL.pt
+INFO:root:
+Dev  After Training: (HR@10:0.4797,NDCG@10:0.2647,HR@20:0.6767,NDCG@20:0.3145,HR@50:0.8903,NDCG@50:0.3574)
+INFO:root:
+Test After Training: (HR@10:0.4487,NDCG@10:0.2468,HR@20:0.6354,NDCG@20:0.2938,HR@50:0.8843,NDCG@50:0.3434)
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/standard/seed_2026/full/log/MovieLens_1M\FHCL\rec-FHCL-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/standard/seed_2026/full/log/MovieLens_1M\FHCL\rec-FHCL-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-22 22:57:11 ---------------------------------------------

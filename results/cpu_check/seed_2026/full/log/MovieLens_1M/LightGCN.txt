@@ -1,0 +1,55 @@
+INFO:root:Namespace(model_name='LightGCN', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-22 10:28:47 ---------------------------------------------
+INFO:root:
+===================================
+ Arguments          | Values       
+===================================
+ batch_size         | 8192        
+ data_appendix      |             
+ dataset            | MovieLens_1M
+ dropout            | 0           
+ early_stop         | 2           
+ emb_size           | 32          
+ epoch              | 2           
+ eval_batch_size    | 1024        
+ gpu                |             
+ l2                 | 1e-05       
+ lr                 | 0.001       
+ main_metric        | NDCG@10     
+ n_layers           | 2           
+ num_neg            | 1           
+ num_workers        | 0           
+ optimizer          | Adam        
+ random_seed        | 2026        
+ save_final_results | 1           
+ test_all           | 0           
+ topk               | 10,20,50    
+===================================
+INFO:root:Device: cpu
+INFO:root:Load corpus from ../data\MovieLens_1M\BaseReader.pkl
+INFO:root:#params: 293152
+INFO:root:LightGCN(
+  (encoder): LGCNEncoder(
+    (embedding_dict): ParameterDict(
+        (item_emb): Parameter containing: [torch.FloatTensor of size 3126x32]
+        (user_emb): Parameter containing: [torch.FloatTensor of size 6035x32]
+    )
+  )
+)
+INFO:root:Test Before Training: (HR@10:0.0966,NDCG@10:0.0435,HR@20:0.1995,NDCG@20:0.0691,HR@50:0.4922,NDCG@50:0.1262)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=0.6812 [40.9 s]	dev=(HR@10:0.5129,NDCG@10:0.2865) [0.9 s] *
+INFO:root:Epoch 2     loss=0.5503 [44.1 s]	dev=(HR@10:0.5114,NDCG@10:0.2857) [0.8 s]
+INFO:root:
+Best Iter(dev)=    1	 dev=(HR@10:0.5129,NDCG@10:0.2865) [86.7 s] 
+INFO:root:Load model from D:/机器学习实验/理论大作业/FHCL-Coursework/results/cpu_check/seed_2026/full/checkpoints/MovieLens_1M/LightGCN.pt
+INFO:root:
+Dev  After Training: (HR@10:0.5129,NDCG@10:0.2865,HR@20:0.7049,NDCG@20:0.3348,HR@50:0.9204,NDCG@50:0.3782)
+INFO:root:
+Test After Training: (HR@10:0.4877,NDCG@10:0.2754,HR@20:0.6920,NDCG@20:0.3269,HR@50:0.9256,NDCG@50:0.3737)
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/cpu_check/seed_2026/full/log/MovieLens_1M\LightGCN\rec-LightGCN-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/cpu_check/seed_2026/full/log/MovieLens_1M\LightGCN\rec-LightGCN-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-22 10:30:32 ---------------------------------------------

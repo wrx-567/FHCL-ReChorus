@@ -1,0 +1,110 @@
+INFO:root:Namespace(model_name='FHCL', model_mode='')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-22 14:02:30 ---------------------------------------------
+INFO:root:
+=============================================
+ Arguments            | Values               
+=============================================
+ ablation             | full                
+ batch_size           | 4096                
+ cl_batch_size        | 256                 
+ contrastive_weight   | 0.7                 
+ data_appendix        |                     
+ dataset              | Grocery_and_Gourm...
+ denoise_threshold    | 0.7                 
+ denoise_weight       | 1.0                 
+ dropout              | 0                   
+ early_stop           | 8                   
+ edge_chunk_size      | 32768               
+ emb_size             | 64                  
+ epoch                | 30                  
+ eval_batch_size      | 1024                
+ generated_edge_ratio | 0.1                 
+ gpu                  |                     
+ kan_grid             | 1                   
+ l2                   | 1e-05               
+ lr                   | 0.001               
+ main_metric          | NDCG@10             
+ n_hyperedges         | 128                 
+ n_layers             | 2                   
+ num_neg              | 1                   
+ num_workers          | 0                   
+ optimizer            | Adam                
+ random_seed          | 2026                
+ reg_weight           | 1e-05               
+ save_final_results   | 1                   
+ temperature          | 0.7                 
+ test_all             | 0                   
+ topk                 | 10,20,50            
+ vgae_weight          | 1.0                 
+=============================================
+INFO:root:Device: cpu
+INFO:root:Load corpus from ../data\Grocery_and_Gourmet_Food\BaseReader.pkl
+INFO:root:#params: 7532098
+INFO:root:FHCL(
+  (user_embedding): Embedding(14682, 64, padding_idx=0)
+  (item_embedding): Embedding(8714, 64, padding_idx=0)
+  (fourier): ModuleList(
+    (0-1): 2 x FourierKAN()
+  )
+  (vgae_hidden): Linear(in_features=64, out_features=64, bias=False)
+  (vgae_mean): Linear(in_features=64, out_features=64, bias=False)
+  (vgae_logstd): Linear(in_features=64, out_features=64, bias=True)
+  (edge_networks): ModuleList(
+    (0-1): 2 x Sequential(
+      (0): Linear(in_features=128, out_features=64, bias=True)
+      (1): LeakyReLU(negative_slope=0.2)
+      (2): Linear(in_features=64, out_features=1, bias=True)
+    )
+  )
+  (hypergraphs): ParameterDict(
+      (gu): Parameter containing: [torch.FloatTensor of size 14682x128]
+      (gi): Parameter containing: [torch.FloatTensor of size 8714x128]
+      (du): Parameter containing: [torch.FloatTensor of size 14682x128]
+      (di): Parameter containing: [torch.FloatTensor of size 8714x128]
+  )
+)
+INFO:root:Test Before Training: (HR@10:0.2836,NDCG@10:0.1611,HR@20:0.4060,NDCG@20:0.1918,HR@50:0.6548,NDCG@50:0.2408)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=96.2809 [280.3 s]	dev=(HR@10:0.2981,NDCG@10:0.1722) [1.5 s] *
+INFO:root:Epoch 2     loss=71.7654 [281.7 s]	dev=(HR@10:0.3479,NDCG@10:0.1980) [1.3 s] *
+INFO:root:Epoch 3     loss=53.0468 [281.9 s]	dev=(HR@10:0.3428,NDCG@10:0.1947) [1.5 s]
+INFO:root:Epoch 4     loss=41.3148 [277.6 s]	dev=(HR@10:0.3363,NDCG@10:0.1838) [1.3 s]
+INFO:root:Epoch 5     loss=38.1229 [279.6 s]	dev=(HR@10:0.3526,NDCG@10:0.1978) [1.3 s]
+INFO:root:Epoch 6     loss=36.7793 [279.5 s]	dev=(HR@10:0.3569,NDCG@10:0.2031) [1.4 s] *
+INFO:root:Epoch 7     loss=35.1866 [281.2 s]	dev=(HR@10:0.3734,NDCG@10:0.2126) [1.3 s] *
+INFO:root:Epoch 8     loss=33.6650 [283.4 s]	dev=(HR@10:0.3761,NDCG@10:0.2151) [1.4 s] *
+INFO:root:Epoch 9     loss=32.4561 [290.6 s]	dev=(HR@10:0.3686,NDCG@10:0.2134) [1.4 s]
+INFO:root:Epoch 10    loss=31.6401 [280.8 s]	dev=(HR@10:0.3705,NDCG@10:0.2115) [1.4 s]
+INFO:root:Epoch 11    loss=30.8948 [288.6 s]	dev=(HR@10:0.3737,NDCG@10:0.2128) [1.4 s]
+INFO:root:Epoch 12    loss=31.6396 [286.4 s]	dev=(HR@10:0.3836,NDCG@10:0.2187) [1.4 s] *
+INFO:root:Epoch 13    loss=29.6239 [309.8 s]	dev=(HR@10:0.3795,NDCG@10:0.2142) [2.9 s]
+INFO:root:Epoch 14    loss=29.0045 [475.6 s]	dev=(HR@10:0.3862,NDCG@10:0.2195) [1.6 s] *
+INFO:root:Epoch 15    loss=28.5202 [297.1 s]	dev=(HR@10:0.3904,NDCG@10:0.2209) [1.3 s] *
+INFO:root:Epoch 16    loss=28.0868 [287.7 s]	dev=(HR@10:0.3878,NDCG@10:0.2208) [1.3 s]
+INFO:root:Epoch 17    loss=27.8881 [287.3 s]	dev=(HR@10:0.3889,NDCG@10:0.2207) [1.4 s]
+INFO:root:Epoch 18    loss=27.3202 [292.8 s]	dev=(HR@10:0.3934,NDCG@10:0.2238) [1.4 s] *
+INFO:root:Epoch 19    loss=27.2316 [301.6 s]	dev=(HR@10:0.3912,NDCG@10:0.2237) [1.5 s]
+INFO:root:Epoch 20    loss=26.7634 [295.5 s]	dev=(HR@10:0.3936,NDCG@10:0.2248) [1.4 s] *
+INFO:root:Epoch 21    loss=26.3299 [284.3 s]	dev=(HR@10:0.3938,NDCG@10:0.2258) [1.3 s] *
+INFO:root:Epoch 22    loss=26.2382 [281.5 s]	dev=(HR@10:0.3951,NDCG@10:0.2236) [1.5 s]
+INFO:root:Epoch 23    loss=26.0304 [289.0 s]	dev=(HR@10:0.3945,NDCG@10:0.2237) [1.5 s]
+INFO:root:Epoch 24    loss=25.6716 [284.0 s]	dev=(HR@10:0.3990,NDCG@10:0.2278) [1.4 s] *
+INFO:root:Epoch 25    loss=25.3057 [280.2 s]	dev=(HR@10:0.3975,NDCG@10:0.2276) [1.3 s]
+INFO:root:Epoch 26    loss=25.0957 [279.6 s]	dev=(HR@10:0.3962,NDCG@10:0.2250) [1.3 s]
+INFO:root:Epoch 27    loss=25.0378 [389.4 s]	dev=(HR@10:0.3973,NDCG@10:0.2282) [2.2 s] *
+INFO:root:Epoch 28    loss=24.7030 [438.7 s]	dev=(HR@10:0.3922,NDCG@10:0.2252) [1.2 s]
+INFO:root:Epoch 29    loss=24.4830 [224.8 s]	dev=(HR@10:0.3948,NDCG@10:0.2256) [1.2 s]
+INFO:root:Epoch 30    loss=24.4555 [293.6 s]	dev=(HR@10:0.3964,NDCG@10:0.2281) [1.3 s]
+INFO:root:
+Best Iter(dev)=   27	 dev=(HR@10:0.3973,NDCG@10:0.2282) [9029.1 s] 
+INFO:root:Load model from D:/机器学习实验/理论大作业/FHCL-Coursework/results/standard/seed_2026/full/checkpoints/Grocery_and_Gourmet_Food/FHCL.pt
+INFO:root:
+Dev  After Training: (HR@10:0.3973,NDCG@10:0.2282,HR@20:0.5224,NDCG@20:0.2597,HR@50:0.7553,NDCG@50:0.3056)
+INFO:root:
+Test After Training: (HR@10:0.3455,NDCG@10:0.1914,HR@20:0.4737,NDCG@20:0.2237,HR@50:0.7233,NDCG@50:0.2729)
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/standard/seed_2026/full/log/Grocery_and_Gourmet_Food\FHCL\rec-FHCL-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving top-100 recommendation results to: D:/机器学习实验/理论大作业/FHCL-Coursework/results/standard/seed_2026/full/log/Grocery_and_Gourmet_Food\FHCL\rec-FHCL-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-22 16:33:15 ---------------------------------------------
